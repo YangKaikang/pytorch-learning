@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===== 数据集和缓存（不上传） =====
+data/
+**/data/
+.ipynb_checkpoints/
+
